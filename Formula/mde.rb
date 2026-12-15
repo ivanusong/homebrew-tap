@@ -1,26 +1,26 @@
 class Mde < Formula
   desc "Single-binary live Markdown web editor CLI & Neovim plugin"
   homepage "https://github.com/ivanusong/markdown-edit-cli"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/ivanusong/markdown-edit-cli/releases/download/v#{version}/mde-aarch64-apple-darwin.tar.gz"
-      sha256 "2da6529dcf8a50d5840841004e5705c5c491cf344d02ed08beb83e7f28352b81"
+      sha256 "850e2c67e866d896cc30961db3718977ad7d35ec686d2561397922874fa5ed55"
     else
       url "https://github.com/ivanusong/markdown-edit-cli/releases/download/v#{version}/mde-x86_64-apple-darwin.tar.gz"
-      sha256 "e8e552434a65e2026ad71fa5ec91eceb40cd24b43057ff2f2cc0fa2a8707ac42"
+      sha256 "a231a3b490d41ef9fafa15b845ae43c2464e1e497c5d686e615b43285f3d3b7e"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/ivanusong/markdown-edit-cli/releases/download/v#{version}/mde-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "8bac97edf31a683ad63c964736c2a63781c9d73e7ed195878abb581214e38c5c"
+      sha256 "47b51d3582a29b5de2f3a57852042e50190baa731e2e46d9e73d94f5419296e8"
     else
       url "https://github.com/ivanusong/markdown-edit-cli/releases/download/v#{version}/mde-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "1504f260bcbb308b383540fa9c5e6b3482ba1dba2c1a72f11eb2d59eafae0d4c"
+      sha256 "81255506844c9497c522a4bafc5c14a5ecb3e32e3ee891b55c8790132ffbd94d"
     end
   end
 
