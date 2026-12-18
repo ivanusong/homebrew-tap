@@ -1,26 +1,26 @@
 class Wedit < Formula
   desc "Single-binary live web editor CLI for Markdown, code, and config files"
   homepage "https://github.com/ivanusong/web-editor-cli"
-  version "0.2.1"
+  version "0.2.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/ivanusong/web-editor-cli/releases/download/v#{version}/wedit-aarch64-apple-darwin.tar.gz"
-      sha256 "219dc2e8cbe511184d9153349dd1cfede14e1e6f2f158aa6cfe5c74f5e1851df"
+      sha256 "767f08ce00892bbf197c94d1e9ec01cb6740525304c0bfc515bcf08428e58fd7"
     else
       url "https://github.com/ivanusong/web-editor-cli/releases/download/v#{version}/wedit-x86_64-apple-darwin.tar.gz"
-      sha256 "d8336e1fb0e1228ed31d1dbc7742cc2fdfa7f3d8de5c56b6638f703a3a3b4ee6"
+      sha256 "79eec6fecf903e6e0751de5c632183f9430ef368f3d435bf46e567e38086ce37"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/ivanusong/web-editor-cli/releases/download/v#{version}/wedit-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "ffecbd7cd3555519801bc2f4251f4bffed0c831ecc3258f206ffe30c803603ed"
+      sha256 "b21e7d14e96c020afce4de37264ff7f064729e3672b86a24cf3b8c6b75b91ded"
     else
       url "https://github.com/ivanusong/web-editor-cli/releases/download/v#{version}/wedit-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "0a12e3afab6e13358c31ab623a8298decd7061bb75e18eb35a4e6cbed2b8b7d1"
+      sha256 "801b2703bb1583a2b4b08d53d2834b3d2b6fd2cad1c37f3ee286cf90ebd72ce0"
     end
   end
 
